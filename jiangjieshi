@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My E-Portfolio - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Layout Table -->
+    <table border="1" width="800" align="center" cellpadding="15" cellspacing="0">
+        
+        <!-- 1. Banner / Header Section -->
+        <tr bgcolor="#003366">
+            <td colspan="2" align="center">
+                <h1>My Portfolio</h1>
+            </td>
+        </tr>
+
+        <!-- Content Row -->
+        <tr>
+            <!-- 2. Navigation / Menu Section -->
+            <td width="180" valign="top" bgcolor="#cce0ff">
+                <h3>Menu</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="about.html">About Me</a></p>
+                <p><a href="portfolio.html">Portfolio</a></p>
+            </td>
+
+            <!-- 3. Main Section -->
+            <td valign="top">
+                <h2>My School Projects</h2>
+                <p>This page will show all the projects I finish in class.</p>
+                
+                <ul>
+                    <li><b>Project 1:</b> Ergonomics Report (Coming Soon)</li>
+                    <li><b>Project 2:</b> HTML Website Layout (In Progress)</li>
+                </ul>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
